@@ -185,3 +185,4 @@
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796265109}
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796358564}
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796472529}
+{"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796558776}
