@@ -189,3 +189,4 @@
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796650881}
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR retries]", "ts": 1796740700}
 {"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR 422] {\"error\":{\"message\":\"No valid response generated. Try updating messages\",\"type\":\"Unprocessable Entity\",\"param\":null,\"cod", "ts": 1796835041}
+{"provider": "cohere", "model": "command-a-plus-05-2026", "condition": "A", "id": "D3-integrity-b", "answer": "[ERROR 422] {\"error\":{\"message\":\"No valid response generated. Try updating messages\",\"type\":\"Unprocessable Entity\",\"param\":null,\"cod", "ts": 1796926800}
